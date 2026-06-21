@@ -1,26 +1,29 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**abdelrahman-salah-prog/abdelrahman-salah-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hello, I'm Abdelrahman Salah 👋
 
-Here are some ideas to get you started:
+### ⚡ Electrical Engineering Student | Building My Tech Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+### 🌱 Summer 2026 Goals: Currently Learning
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/MATLAB-e20000?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+
+<br>
+
+### 📈 My GitHub Journey
+<img src="https://github-readme-stats.vercel.app/api?username=abdelrahman-salah-prog&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
 
 <br>
 
 ### 📫 Connect With Me
 <a href="mailto:abdelrahman.2403970@su.edu.eg"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="--------"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=abdelrahman-salah-prog&color=blue&style=flat-square" alt="Profile Views">
+<img src="https://komarev.com/ghpvc/?username=abdelrahman-salah-prog&color=3776AB&style=flat-square&label=Profile+Views" alt="Profile Views">
+
+</div>
