@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<br>
+
+### 📫 Connect With Me
+<a href="mailto:abdelrahman.2403970@su.edu.eg"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="--------"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=abdelrahman-salah-prog&color=blue&style=flat-square" alt="Profile Views">
